@@ -134,4 +134,6 @@ License
 This project is open-sourced under the MIT License.
 
 Contact
++254758599391
+nduatifelixwain@gmail.com
 Felix Wainaina Nduati - Felix-wainaina
